@@ -17,7 +17,7 @@ https://github.com/user-attachments/assets/5c4d3ce8-0135-4e6e-b003-b20f81f834d4
 **⚠️特别提醒**：操作动作由智能体自主决定，可能存在不可控的操作风险，建议体验是时刻关注手机动态如遇到操作风险及时终止任务或者使用测试手机进行体验，避免误操作带来问题。
 
 ## 🎉 News
-- **[2026/12/18]**: [ColorGUI Agent 独立仓库](https://github.com/MadeAgents/ColorGUI)已开源，提供通过 ADB 操作 Android 设备的轻量级参考实现。方法与评测详见 [ColorGUI 技术报告](https://arxiv.org/abs/2612.18323)，模型发布动态可关注 [Hugging Face 上的 ColorGUI 模型合集](https://huggingface.co/collections/MadeAgents/colorgui)。
+- **[2026/12/18]**: 我们发布了最新的 [ColorGUI 技术报告](https://arxiv.org/abs/2612.18323)。参考实现见 [ColorGUI 代码仓库](https://github.com/MadeAgents/ColorGUI)，模型将在 [Hugging Face 的 ColorGUI 合集](https://huggingface.co/collections/MadeAgents/colorgui)发布。
 - **[2026/07/10]**: 我们发布了 [ColorGUI-32B](https://huggingface.co/MadeAgents/ColorGUI-32B)，并已适配 MobileUse 中的轻量版 ColorMobileAgent 框架。使用方式和整体架构可参考 [ColorMobileAgent 文档](color_mobile_agent.md)。
 - **[2025/10/22]**: 我们的[技术报告](https://arxiv.org/abs/2510.19386) **ColorAgent: Building A Robust, Personalized, and Interactive OS Agent** 已发布！代码已更新，同时支持 ColorAgent 与 MobileUse 的智能体框架。
 - **[2025/09/19]**: 我们的[论文](https://arxiv.org/abs/2507.16853) "MobileUse: A Hierarchical Reflection-Driven GUI Agent for Autonomous Mobile Operation" 已被 NeurIPS 2025 接收！

@@ -21,7 +21,7 @@ The user inputs the task description on the Web interface, and the agent automat
 
 
 ## 🎉 News
-- **[2026/12/18]**: The standalone [ColorGUI Agent repository](https://github.com/MadeAgents/ColorGUI) is now available as a lightweight reference implementation for controlling Android devices over ADB. Read the [ColorGUI technical report](https://arxiv.org/abs/2612.18323) and follow the [ColorGUI model collection on Hugging Face](https://huggingface.co/collections/MadeAgents/colorgui) for model releases.
+- **[2026/12/18]**: We released our latest [ColorGUI technical report](https://arxiv.org/abs/2612.18323). The reference implementation is available in the [ColorGUI code repository](https://github.com/MadeAgents/ColorGUI), and model releases will appear in the [ColorGUI collection on Hugging Face](https://huggingface.co/collections/MadeAgents/colorgui).
 - **[2026/07/10]**: We released [ColorGUI-32B](https://huggingface.co/MadeAgents/ColorGUI-32B) and adapted it to the lightweight ColorMobileAgent framework in MobileUse. See the [ColorMobileAgent guide](docs/color_mobile_agent.md) for usage and architecture details.
 - **[2025/10/22]**: Our [techniqual report](https://arxiv.org/abs/2510.19386), **ColorAgent: Building A Robust, Personalized, and Interactive OS Agent**, now is released! The code is updated to support the agentic framework for both ColorAgent and MobileUse.
 - **[2025/09/19]**: [MobileUse](https://arxiv.org/abs/2507.16853) is accepted by The Thirty-ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025)!
